@@ -1,5 +1,7 @@
 # Healthcare / Survey Data Cleaning & Audit
 
+**Author:** Nisarg Pawar
+
 A complete, reproducible Python data quality inspection, cleaning, outlier detection, and before-and-after auditing pipeline built on the UCI **Estimation of Obesity Levels Based on Eating Habits and Physical Condition** survey dataset.
 
 ## Project Structure

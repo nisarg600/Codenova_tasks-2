@@ -1,5 +1,7 @@
 """Automated data cleaning and quality audit script for the Healthcare / Survey dataset.
 
+Author: Nisarg Pawar
+
 Reads the untouched raw dataset from data/raw/original_dataset.csv, applies
 reproducible standardization, deduplication, text normalization, missing-value
 imputation, and domain validation checks, and saves the cleaned dataset to

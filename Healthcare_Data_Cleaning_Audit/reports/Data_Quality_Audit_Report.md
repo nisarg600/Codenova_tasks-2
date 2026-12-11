@@ -1,6 +1,7 @@
 # DATA QUALITY AUDIT REPORT
 
-**Project Title:** Healthcare / Survey Data Cleaning & Audit
+**Project Title:** Healthcare / Survey Data Cleaning & Audit  
+**Author:** Nisarg Pawar
 
 ---
 

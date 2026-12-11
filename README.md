@@ -6,6 +6,8 @@
 ![Dataset](https://img.shields.io/badge/Dataset-UCI%20ID%20544-005A9C)
 ![Status](https://img.shields.io/badge/Audit-Verified-2EA44F)
 
+**Author:** Nisarg Pawar  
+
 A reproducible, end-to-end **data quality inspection, statistical outlier auditing, standardization, and before-and-after verification pipeline** built on the UCI Machine Learning Repository *Estimation of Obesity Levels Based on Eating Habits and Physical Condition* survey dataset (2,111 records, 17 attributes).
 
 ---
